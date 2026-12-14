@@ -9,7 +9,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class IonCudos {
     public static void main(String[] args) throws Exception {
-        String username = "anilkumar.bh@vvce.ac.in", password = "", expectedTitle = "IONERP";
+        String username = "598060847652", password = "01082006", expectedTitle = "IONERP";
         WebDriver driver = new ChromeDriver();
 
         try {
